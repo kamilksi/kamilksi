@@ -31,7 +31,7 @@ This is my personal engineering lab: a place for experiments, side projects, dev
 | **Infrastructure** | Linux · Docker · Proxmox · Cloudflare |
 | **Delivery** | Git · GitLab CI/CD · GitHub Actions |
 | **Developer environment** | macOS · Neovim · Ghostty · tmux |
-| **Mobile** | Flutter · Dart |
+| **Mobile** | Flutter · Dart · React Native |
 
 TypeScript is my primary language. I work with Python on backend systems and explore Go for personal projects and systems programming.
 
