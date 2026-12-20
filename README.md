@@ -25,13 +25,13 @@ This is my personal engineering lab: a place for experiments, side projects, dev
 
 | | Technologies |
 | --- | --- |
-| **Languages** | TypeScript · Python · Go |
+| **Languages** | TypeScript · Python · Go · Dart |
 | **Backend** | NestJS · Hono · FastAPI · Bun · Node.js |
 | **Data** | PostgreSQL · Drizzle ORM |
 | **Infrastructure** | Linux · Docker · Proxmox · Cloudflare |
 | **Delivery** | Git · GitLab CI/CD · GitHub Actions |
 | **Developer environment** | macOS · Neovim · Ghostty · tmux |
-| **Mobile** | Flutter · Dart · React Native |
+| **Mobile** | Flutter · React Native |
 
 TypeScript is my primary language. I work with Python on backend systems and explore Go for personal projects and systems programming.
 
